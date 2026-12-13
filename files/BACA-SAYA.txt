@@ -1,0 +1,3 @@
+Simpan di folder ini file PDF kecil (< 25 MB) untuk diunduh mahasiswa:
+- cv-agustinus-giai.pdf   (dipakai tombol "Unduh CV")
+- rps-kalkulus-1.pdf, dst. (tautkan di js/data.js, mis. url: "files/rps-kalkulus-1.pdf")

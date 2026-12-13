@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="48" viewBox="0 0 80 48">
+  <!-- Motif spiral ganda (terinspirasi lukisan kulit kayu Sentani) dengan gigi segitiga gaya ukiran -->
+  <rect width="80" height="48" fill="#6b3d1e"/>
+  <path d="M0 0h80v6H0zM0 42h80v6H0z" fill="#3f2311"/>
+  <path d="M0 6l5 6 5-6 5 6 5-6 5 6 5-6 5 6 5-6 5 6 5-6 5 6 5-6 5 6 5-6 5 6 5-6z" fill="#f5b800"/>
+  <path d="M0 42l5-6 5 6 5-6 5 6 5-6 5 6 5-6 5 6 5-6 5 6 5-6 5 6 5-6 5 6 5-6 5 6z" fill="#f5b800"/>
+  <g fill="none" stroke="#fdf6e3" stroke-width="2.4" stroke-linecap="round">
+    <path d="M20 24a2 2 0 0 1 4 0a4 4 0 0 1-8 0a6 6 0 0 1 12 0a8 8 0 0 1-16 0a10 10 0 0 1 20 0"/>
+    <path d="M60 24a2 2 0 0 1-4 0a4 4 0 0 1 8 0a6 6 0 0 1-12 0a8 8 0 0 1 16 0a10 10 0 0 1-20 0"/>
+    <path d="M30 24C36 24 36 30 40 30S44 24 50 24" stroke="#5cc26b"/>
+  </g>
+  <circle cx="40" cy="17" r="2" fill="#4fa3e0"/><circle cx="0" cy="24" r="2" fill="#4fa3e0"/><circle cx="80" cy="24" r="2" fill="#4fa3e0"/>
+</svg>

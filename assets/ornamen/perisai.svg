@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="360" viewBox="0 0 120 360">
+  <!-- Panel vertikal terinspirasi bentuk perisai ukir pesisir selatan Papua: gulungan S, sayap ganda, segitiga. Interpretasi bebas. -->
+  <path d="M60 4C96 4 112 30 112 70V300C112 336 90 356 60 356S8 336 8 300V70C8 30 24 4 60 4Z" fill="#6b3d1e" stroke="#2a160a" stroke-width="4"/>
+  <g fill="none" stroke="#f3e2c8" stroke-width="5" stroke-linecap="round">
+    <path d="M60 40c-22 0-22 26 0 26s22 26 0 26"/>
+    <path d="M30 120a14 14 0 1 1 14 14q-14 0-14 14M90 120a14 14 0 1 0-14 14q14 0 14 14"/>
+    <path d="M60 170c-26 0-26 30 0 30s26 30 0 30"/>
+    <path d="M30 268a14 14 0 1 0 14-14M90 268a14 14 0 1 1-14-14"/>
+  </g>
+  <g fill="#f5b800"><path d="M20 104l10-12 10 12zM80 104l10-12 10 12zM20 244l10 12 10-12zM80 244l10 12 10-12z"/>
+  <circle cx="60" cy="110" r="6"/><circle cx="60" cy="250" r="6"/><circle cx="60" cy="318" r="9"/></g>
+  <path d="M60 300l-14 18 14 18 14-18z" fill="none" stroke="#2f7d3b" stroke-width="4"/>
+  <path d="M8 160H112M8 240H112" stroke="#2a160a" stroke-width="3" opacity=".5"/>
+</svg>

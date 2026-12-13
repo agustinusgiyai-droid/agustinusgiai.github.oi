@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <!-- Tekstur jaring/anyaman noken, dipakai tipis sebagai latar -->
+  <path d="M0 14L14 0 28 14 14 28z" fill="none" stroke="#6b3d1e" stroke-opacity=".14" stroke-width="1.4"/>
+  <circle cx="14" cy="14" r="1.4" fill="#6b3d1e" fill-opacity=".18"/>
+</svg>

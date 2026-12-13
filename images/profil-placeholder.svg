@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b4f8a"/><stop offset="1" stop-color="#072c4d"/></linearGradient></defs>
+  <rect width="400" height="480" fill="url(#g)"/>
+  <circle cx="200" cy="180" r="78" fill="#f5b800"/>
+  <path d="M60 480c0-100 62-160 140-160s140 60 140 160z" fill="#2f7d3b"/>
+  <text x="200" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="64" font-weight="700" fill="#072c4d">AG</text>
+  <text x="200" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#fdf6e3">Ganti dengan images/profil.jpg</text>
+</svg>

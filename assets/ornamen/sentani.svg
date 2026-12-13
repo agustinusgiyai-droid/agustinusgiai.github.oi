@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <!-- Ubin motif ikan & kadal, terinspirasi lukisan kulit kayu (malo/kapa) Danau Sentani. Digambar ulang, bukan salinan karya tertentu. -->
+  <rect width="160" height="120" fill="#8a5a33"/>
+  <g fill="none" stroke="#2a160a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ikan -->
+    <path d="M14 34Q40 12 66 34Q40 56 14 34Z" fill="#f3e2c8"/>
+    <path d="M66 34l12-10v20z" fill="#f3e2c8"/>
+    <path d="M30 26q6 8 0 16M40 24q6 10 0 20M50 26q6 8 0 16"/>
+    <circle cx="22" cy="33" r="3" fill="#2a160a"/>
+    <!-- kadal -->
+    <path d="M96 86q10-4 22 0q10 4 20-2" stroke-width="7" stroke="#f3e2c8"/>
+    <path d="M96 86q10-4 22 0q10 4 20-2"/>
+    <path d="M138 84a8 8 0 1 1 -8 8a4 4 0 1 1 4-4"/>
+    <circle cx="92" cy="86" r="6" fill="#f3e2c8"/>
+    <path d="M104 82l-6-10M104 90l-6 10M124 86l6-10M124 90l6 10"/>
+    <!-- spiral pengisi -->
+    <path d="M110 30a3 3 0 0 1 6 0a6 6 0 0 1-12 0a9 9 0 0 1 18 0a12 12 0 0 1-24 0" stroke="#f5b800"/>
+    <path d="M40 92a3 3 0 0 1 6 0a6 6 0 0 1-12 0a9 9 0 0 1 18 0a12 12 0 0 1-24 0" stroke="#f5b800"/>
+  </g>
+  <g fill="#f3e2c8"><circle cx="80" cy="60" r="2.5"/><circle cx="150" cy="20" r="2.5"/><circle cx="8" cy="108" r="2.5"/><circle cx="70" cy="110" r="2"/></g>
+</svg>

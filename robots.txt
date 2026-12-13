@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /alat/
+Sitemap: https://agustinusgiai.github.io/sitemap.xml
