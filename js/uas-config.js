@@ -10,7 +10,7 @@ var UAS_CONFIG = {
      "https://script.google.com/macros/s/AKfycb.../exec" */
   endpoint: "https://script.google.com/macros/s/AKfycby4j4bNJvwLTWVeTJJp1c29VJefiEz1oxBapIzx9w2yjEmHSO4-qPUzIRF76-AtRczwNw/exec",
   /* false = UAS ditutup (mahasiswa tidak bisa mulai). Ubah ke true saat ujian dimulai. */
-  dibuka: true,
+  dibuka: false,
    ulang: {"2026061034090":2 },
    ulang: {"2026061034090":1 }
 };
