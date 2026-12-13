@@ -43,7 +43,9 @@
       BANK = await bukaBank(kode);
       kunciSimpan = "uasPK:" + nim;
       S = ambil(kunciSimpan);
-      if (!S || S.kode !== kode) S = { nama, nim, kode, mulai: Date.now(), jawaban: {}, selesai: null, hasil: null, terkirim: false };
+      const izinUlang = +((C.ulang || {})[nim] || 0);
+      if (S && S.selesai && izinUlang >= (S.percobaan || 1)) S = { percobaan: (S.percobaan || 1) + 1 };
+      if (!S || S.kode !== kode) S = { nama, nim, kode, mulai: Date.now(), jawaban: {}, selesai: null, hasil: null, terkirim: false, percobaan: (S && S.percobaan) || 1 };
       S.nama = S.selesai ? S.nama : nama;
       simpan(kunciSimpan, S);
       if (S.selesai) return tampilkanHasil();
@@ -141,6 +143,7 @@
     S.selesai = Date.now();
     S.hasil = { benarL, benarP, benar: benarL + benarP, nilai: (benarL + benarP) * 2, lembar, cara,
       durasi: Math.round((S.selesai - S.mulai) / 6000) / 10 };
+    if ((S.percobaan || 1) > 1) S.hasil.cara += ` (ulang ke-${S.percobaan - 1})`;
     simpan(kunciSimpan, S);
     window.removeEventListener("beforeunload", jaga);
     kirim(); tampilkanHasil();
