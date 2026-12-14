@@ -71,7 +71,8 @@ Ubah `js/data.js` di GitHub (ikon pensil) → Commit. Kosongkan `""` untuk menye
 - Halaman: `uas-pk.html` (tombol "Ujian Akhir Semester" pada kartu mata kuliah di halaman Mengajar).
 - 50 soal (25 LaTeX + 25 Python), pilihan A–E, 60 menit, 10 paket urutan soal & pilihan berbeda (kode UAS001–UAS010).
 - Mahasiswa wajib mengisi Nama Lengkap, NIM, dan kode masuk. NIM + kode diperiksa terhadap daftar peserta (disimpan sebagai sidik SHA-256, bukan teks).
-- Bank soal dienkripsi di `js/uas-data.js`; hanya terbuka dengan kode paket yang sah.
-- Nilai tampil ke mahasiswa dan dikirim ke Google Sheet dosen lewat Google Apps Script. Isi alamatnya di `js/uas-config.js` (`endpoint`). Langkah lengkap ada di lembar "Petunjuk" berkas Excel rekap.
-- Menutup UAS setelah selesai: ubah `dibuka: true` menjadi `false` di `js/uas-config.js`.
+- Soal dan kunci jawaban TIDAK disimpan di website. Keduanya ada di server Google Apps Script milik dosen (berkas Kode_Apps_Script_UAS.gs, rahasia). Browser hanya menerima teks soal setelah NIM dan kode masuk pribadi cocok; nilai dihitung di server.
+- Isi alamat Web App di `js/uas-config.js` (`endpoint`). Langkah lengkap ada di lembar "Petunjuk" berkas Excel rekap.
+- Membuka/menutup UAS, durasi, dan izin mengerjakan ulang diatur di lembar Pengaturan dan Izin Ulang pada Google Sheet dosen.
+- Jangan pernah mengunggah berkas berisi soal, kunci, atau kode masuk ke repositori ini.
 - Batas pengamanan: ujian berjalan di browser mahasiswa. Mahasiswa yang mahir dapat membuka kunci jawaban lewat alat pengembang setelah masuk dengan kodenya. Untuk ujian bernilai besar, awasi di kelas.

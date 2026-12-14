@@ -1,15 +1,12 @@
 /* =====================================================================
    PENGATURAN UAS — Pemrograman Komputer (LaTeX & Python)
+   Berkas ini publik dan TIDAK berisi soal maupun kunci jawaban.
+   Soal, kunci, kode masuk, buka/tutup UAS, dan izin ulang diatur di
+   Google Sheet dosen (server Google Apps Script), bukan di sini.
    ===================================================================== */
 var UAS_CONFIG = {
   judul: "UAS Pemrograman Komputer (LaTeX & Python)",
   kelas: "MSN244119-B · Teknik Mesin UNCEN",
-  durasiMenit: 60,
-  /* Alamat Web App Google Apps Script yang menyimpan hasil ke Google Sheet Bapak.
-     Lihat langkah di lembar "Petunjuk" pada Rekap_Nilai_UAS_Pemrograman_Komputer.xlsx. Contoh:
-     "https://script.google.com/macros/s/AKfycb.../exec" */
-  endpoint: "https://script.google.com/macros/s/AKfycby4j4bNJvwLTWVeTJJp1c29VJefiEz1oxBapIzx9w2yjEmHSO4-qPUzIRF76-AtRczwNw/exec",
-  /* false = UAS ditutup (mahasiswa tidak bisa mulai). Ubah ke true saat ujian dimulai. */
-  dibuka: true,
-  ulang: {"2026061034090":2, "2026061034090":2 },
+  /* Alamat Web App Google Apps Script. Contoh: "https://script.google.com/macros/s/AKfycb.../exec" */
+  endpoint: ""
 };

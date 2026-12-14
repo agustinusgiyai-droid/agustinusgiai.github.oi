@@ -414,7 +414,7 @@ open("404.html","w").write(f'''{head("404.html","Halaman tidak ditemukan","Halam
 
 
 # ===================== UAS PEMROGRAMAN KOMPUTER =====================
-UAS_SCR = '<script src="js/uas-config.js"></script>\n<script src="js/uas-data.js"></script>\n<script src="js/uas.js"></script>\n'
+UAS_SCR = '<script src="js/uas-config.js"></script>\n<script src="js/uas.js"></script>\n'
 IKON_UAS = ic("kertas","big")
 KEPALA_UAS = head("uas-pk.html","UAS Pemrograman Komputer — Agustinus Giai","Ujian Akhir Semester daring Pemrograman Komputer (LaTeX & Python).")
 KEPALA_MENU = header("mengajar.html")
@@ -443,20 +443,20 @@ open("uas-pk.html","w").write(f"""{KEPALA_UAS}
       <input id="nama" required placeholder="Sesuai daftar hadir" autocomplete="name">
       <label for="nim">NIM</label>
       <input id="nim" required inputmode="numeric" placeholder="Contoh: 2026061034002">
-      <label for="kode">Kode masuk UAS</label>
-      <input id="kode" required placeholder="UAS001" autocapitalize="characters" spellcheck="false">
+      <label for="kode">Kode masuk pribadi</label>
+      <input id="kode" required placeholder="Contoh: UAS003-K7QM" autocapitalize="characters" spellcheck="false">
       <p class="pesan-masuk" id="pesan-masuk" role="status" aria-live="polite"></p>
       <button class="btn kuning besar" type="submit" id="btn-mulai">Mulai UAS</button>
     </form>
-    <div class="kartu-masuk" id="tutup" hidden><h2 class="judul kecil">UAS belum dibuka</h2><p>Silakan menunggu instruksi dosen.</p></div>
+    <div class="kartu-masuk" id="tutup" hidden><h2 class="judul kecil">UAS belum dibuka</h2><p>Server UAS belum disiapkan. Silakan menunggu instruksi dosen.</p></div>
     <div class="aturan">
       <h2 class="judul kecil">Tata tertib</h2>
       <ol class="langkah">
         <li><b>50 soal</b>: Bagian A LaTeX (1–25) dan Bagian B Python (26–50), masing-masing 5 pilihan A–E.</li>
         <li>Waktu <b>60 menit</b> berjalan sejak Anda menekan <i>Mulai UAS</i> dan tidak bisa dihentikan. Saat waktu habis, jawaban terkumpul otomatis.</li>
-        <li>Gunakan kode masuk yang tertulis di samping nama Anda. Kode setiap mahasiswa berbeda paket soal.</li>
-        <li>Jawaban tersimpan otomatis. Bila halaman tertutup, masuk lagi dengan NIM dan kode yang sama; waktu tetap berjalan.</li>
-        <li>Setiap jawaban benar bernilai 2. Nilai langsung tampil dan dikirim ke dosen.</li>
+        <li>Gunakan kode masuk pribadi yang tertulis di samping nama Anda (contoh: UAS003-K7QM). Kode hanya berlaku untuk NIM Anda; 5 kali salah kode membuat NIM terkunci 15 menit.</li>
+        <li>Jawaban tersimpan otomatis di perangkat. Bila halaman tertutup, masuk lagi dengan NIM dan kode yang sama; waktu tetap berjalan menurut jam server.</li>
+        <li>Setiap jawaban benar bernilai 2. Jawaban dinilai oleh server dosen, lalu nilai langsung tampil. Satu NIM hanya dapat mengerjakan satu kali.</li>
         <li>Kerjakan sendiri. Jangan membagikan kode masuk Anda.</li>
       </ol>
       <p class="kecil-teks">Pintasan papan ketik: tombol A–E untuk memilih, ← → untuk berpindah soal.</p>
