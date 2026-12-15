@@ -8,5 +8,6 @@ var UAS_CONFIG = {
   judul: "UAS Pemrograman Komputer (LaTeX & Python)",
   kelas: "MSN244119-B · Teknik Mesin UNCEN",
   /* Alamat Web App Google Apps Script. Contoh: "https://script.google.com/macros/s/AKfycb.../exec" */
-  endpoint: "https://script.google.com/macros/s/AKfycbyDQbuzQnXJ_GdIlQ8ZRuUFCDWYs6vDFAAOi4a6csCGx8r57mZtIcdyQ-toxbkBU1yJ/exec"
+  endpoint: "https://script.google.com/macros/s/AKfycbyDQbuzQnXJ_GdIlQ8ZRuUFCDWYs6vDFAAOi4a6csCGx8r57mZtIcdyQ-toxbkBU1yJ/exec",
+   ulang:{"2026061034090" : 1}
 };
