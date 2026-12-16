@@ -498,3 +498,29 @@ img{max-width:100%;display:block}
   .pil-waktu{min-width:0;padding:2px 10px}.pil-waktu span{display:none}.pil-waktu b{font-size:19px}
   #btn-kumpul{min-height:40px;padding:6px 12px;font-size:14px}
 }
+
+/* ===== UAS Kalkulus I: notasi matematika, essay, palet simbol ===== */
+.mt{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:1.08em}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .15em;font-size:.92em;line-height:1.15}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 .2em .05em}
+.fr>span:last-child{padding:.05em .2em 0}
+.ov{border-top:1.5px solid currentColor;padding:0 .12em;margin-left:.02em}
+.lim{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1;margin-right:.2em}
+.lim sub{font-size:.62em;margin-top:.15em;white-space:nowrap}
+.ig{display:inline-flex;align-items:center;font-size:1.55em;line-height:1;vertical-align:-.25em;margin-right:.08em}
+.igl{display:inline-flex;flex-direction:column;justify-content:space-between;font-size:.42em;line-height:1;margin-left:.1em;height:2.3em;font-style:normal}
+.s-esai{--sc:var(--hijau)}.s-esai .ks-bagian{color:var(--hijau)}
+.nav-soal button.es{border-color:#cfe8d6;background:#e4f3e8;color:#1f5e2b;font-weight:800}
+.l-e{background:#e4f3e8;color:#1f5e2b}
+.ks-skor{display:inline-block;margin-left:auto;background:var(--kuning-pucat);color:#7a5a00;border-radius:999px;padding:2px 10px;font-weight:700;font-size:14px}
+.palet{border:1.5px solid #cfe0f2;border-radius:12px;background:#f4f8fd;padding:10px;margin:14px 0 8px}
+.palet-g{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:3px 0}
+.palet-g>span{font-size:12px;font-weight:700;color:var(--biru-tua);min-width:78px}
+.palet button{font:inherit;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:19px;min-width:40px;height:38px;padding:0 8px;border-radius:8px;border:1.5px solid #b9cfe8;background:#fff;color:#0b2e55;cursor:pointer}
+.palet button:hover,.palet button:focus-visible{background:var(--kuning-pucat);border-color:var(--kuning)}
+textarea.esai{width:100%;min-height:300px;box-sizing:border-box;border:2px solid #b9cfe8;border-radius:12px;padding:12px 14px;font-family:"Cambria Math","STIX Two Math","Source Sans 3",serif;font-size:18px;line-height:1.6;resize:vertical;background:#fffdf6}
+textarea.esai:focus{outline:3px solid var(--kuning);border-color:var(--biru)}
+.esai-info{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#5b6675;margin-top:6px}
+.esai-tip{font-size:15px;color:#4a5562;background:#fff7dd;border-left:4px solid var(--kuning);padding:8px 12px;border-radius:8px;margin:10px 0 0}
+@media (max-width:640px){.palet button{min-width:36px;height:36px;font-size:16px}.palet-g>span{min-width:100%}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

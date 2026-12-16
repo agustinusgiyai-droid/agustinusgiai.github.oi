@@ -76,3 +76,9 @@ Ubah `js/data.js` di GitHub (ikon pensil) → Commit. Kosongkan `""` untuk menye
 - Membuka/menutup UAS, durasi, dan izin mengerjakan ulang diatur di lembar Pengaturan dan Izin Ulang pada Google Sheet dosen.
 - Jangan pernah mengunggah berkas berisi soal, kunci, atau kode masuk ke repositori ini.
 - Batas pengamanan: ujian berjalan di browser mahasiswa. Mahasiswa yang mahir dapat membuka kunci jawaban lewat alat pengembang setelah masuk dengan kodenya. Untuk ujian bernilai besar, awasi di kelas.
+
+## UAS Kalkulus I
+- Halaman: `uas-kalkulus.html` (tombol "Ujian Akhir Semester" pada kartu Kalkulus I di halaman Mengajar).
+- 20 pilihan ganda + 3 essay hitungan, 120 menit; essay dilengkapi palet simbol matematika.
+- Soal dan kunci TIDAK ada di website; keduanya di server Google Apps Script terpisah (Kode_Apps_Script_UAS_Kalkulus_I.gs, rahasia).
+- Isi alamat Web App di `js/uas-kal-config.js` (`endpoint`).

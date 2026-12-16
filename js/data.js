@@ -53,8 +53,9 @@ var RISET = [
 /* --- Mata kuliah. "id" dipakai untuk menghubungkan dokumen terkunci (js/dokumen.js).
        Jangan ubah id setelah dokumen diisi lewat alat/kunci-dokumen.html --- */
 var MATAKULIAH = [
-  { id: "kalkulus-1", kode: "", nama: "Kalkulus I", kampus: "UNCEN", prodi: "Teknik Mesin S1",
-    isi: "Fungsi, limit, turunan, integral dan penerapannya. Buku latihan soal 16 pertemuan." },
+  { id: "kalkulus-1", kode: "MSN244105", nama: "Kalkulus I", kampus: "UNCEN", prodi: "Teknik Mesin S1",
+    isi: "Fungsi, limit, turunan, integral dan penerapannya. Buku latihan soal 16 pertemuan.",
+    ujian: { label: "UAS daring · 20 PG + 3 essay · 120 menit", url: "uas-kalkulus.html" } },
   { id: "kalkulus-2", kode: "", nama: "Kalkulus II", kampus: "UNCEN", prodi: "Teknik Mesin S1",
     isi: "Teknik integrasi, deret, dan kalkulus multivariabel. Buku latihan soal 16 pertemuan." },
   { id: "matematika-teknik-2b", kode: "", nama: "Matematika Teknik II B", kampus: "UNCEN", prodi: "Teknik Mesin S1 · 3 sks",

@@ -21,7 +21,7 @@
   };
   const PESAN = {
     cocok: "NIM dan kode masuk tidak cocok. Pakai kode pribadi yang tertulis di samping nama Anda (contoh: UAS003-K7QM).",
-    blokir: "Terlalu banyak percobaan kode yang salah. Tunggu 2 menit lalu coba lagi, atau hubungi dosen.",
+    blokir: "Terlalu banyak percobaan kode yang salah. Tunggu 3 menit lalu coba lagi, atau hubungi dosen.",
     tutup: "UAS belum dibuka atau sudah ditutup. Silakan menunggu instruksi dosen.",
     sesi: "Sesi ujian tidak ditemukan. Masuk ulang dengan NIM dan kode yang sama.",
     jaringan: "Tidak dapat terhubung ke server UAS. Periksa koneksi internet, lalu coba lagi.",
